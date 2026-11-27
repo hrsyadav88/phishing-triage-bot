@@ -1,0 +1,8 @@
+From: "GitHub" <noreply@github.com>
+Reply-To: noreply@github.com
+To: me@example.com
+Subject: Your weekly digest
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain
+
+Hi, here is your weekly summary. Visit https://github.com/notifications to view.

@@ -1,0 +1,12 @@
+From: "PayPal Security" <service@paypa1-secure.xyz>
+Reply-To: helpdesk@mail-collector.top
+Return-Path: <bounce@mailer.badhost.ru>
+To: victim@example.com
+Subject: URGENT: Verify your account within 24 hours
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Your account will be closed. Action required immediately.</p>
+<a href="http://185.220.101.5/login">www.paypal.com/verify</a>
+<p>See attached invoice.</p></body></html>

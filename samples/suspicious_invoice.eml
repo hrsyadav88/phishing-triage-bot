@@ -1,0 +1,7 @@
+From: "Accounts Team" <accounts@gmail.com>
+To: me@example.com
+Subject: Payment failed - final notice
+Authentication-Results: mx.example.com; spf=softfail; dkim=pass; dmarc=none
+Content-Type: text/plain
+
+Your payment failed. Click here: https://bit.ly/3xYzAbc
