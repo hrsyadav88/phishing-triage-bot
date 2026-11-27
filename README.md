@@ -85,7 +85,7 @@ Sample report for `phish_paypal.eml`:
 phishing-triage-bot/
 ├── triage.py        # ingest, detect, AI note, report
 ├── samples/         # test emails (phishing, suspicious, benign)
-├── reports/         # generated output (git-ignored)
+├── reports/         # created automatically when reports are generated
 └── README.md
 ```
 
