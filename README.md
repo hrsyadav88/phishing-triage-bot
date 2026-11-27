@@ -46,7 +46,7 @@ SOC teams receive hundreds of user-reported phishing emails a day. Manually chec
 Requires only **Python 3.8+**. No packages to install.
 
 ```bash
-git clone https://github.com/<your-username>/phishing-triage-bot.git
+git clone https://github.com/hrsyadav88/phishing-triage-bot.git
 cd phishing-triage-bot
 
 python triage.py samples            # triage a folder
